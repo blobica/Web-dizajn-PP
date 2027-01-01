@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUUS – Konji na filmu</title>
+    <link rel="icon" type="image/png" href="./Slike/favicon.png">
+    <link rel="stylesheet" href="./zajednica.css">
+    <script src="./zajednica.js" defer></script>
+    <script src="./konji na filmu.js" defer></script>
+</head>
+<body>
+    <div class="sajt">
+        <!-- ZAJEDNIČKO ZAGLAVLJE I NAVIGACIJA -->
+        <header class="zaglavlje">
+            <div class="okvir zaglavlje-gornje">
+                <a href="index.html" class="logo" aria-label="EQUUS – početna">
+                    <img src="./Slike/logo.png" alt="EQUUS">
+                </a>
+                <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="sve-stranice" aria-label="Prikaži sve stranice">☰</button>
+            </div>
+            <nav class="okvir navigacija" aria-label="Glavna navigacija">
+                <button type="button" class="strelica" id="prethodne-strane" aria-label="Prethodne stranice">‹</button>
+                <div class="meni-prozor" id="meni-prozor">
+                    <ul class="meni" id="meni">
+                        <li><a href="index.html">Početna</a></li>
+                        <li><a href="istorija.html">Poreklo i istorija</a></li>
+                        <li><a href="rase.html">Rase konja</a></li>
+                        <li><a href="ponasanje.html">Ponašanje konja</a></li>
+                        <li><a href="divlji_konji.html">Divlji konji</a></li>
+                        <li><a href="sportovi.html">Konjički sportovi</a></li>
+                        <li><a href="poznati_konji.html">Poznati konji</a></li>
+                        <li><a href="mitologija.html">Konji u mitologiji i legendama</a></li>
+                        <li><a href="umetnost_i_kultura.html">Konji u umetnosti i kulturi</a></li>
+                        <li><a href="konji_na_filmu.html" class="aktivna" aria-current="page">Konji na filmu</a></li>
+                        <li><a href="zanimljivosti_i_mitovi.html">Zanimljivosti i mitovi</a></li>
+                        <li><a href="idealna_rasa.html">Pronađi idealnu rasu</a></li>
+                        <li><a href="kviz.html">Kviz o konjima</a></li>
+                        <li><a href="galerija.html">Multimedijalna galerija</a></li>
+                        <li><a href="zajednica.html">Zajednica</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="strelica" id="sledece-strane" aria-label="Sledeće stranice">›</button>
+            </nav>
+            <!-- JavaScript iz horizontalnog menija kopira sve stavke u ovaj spisak. -->
+            <nav class="sve-stranice" id="sve-stranice" aria-label="Sve stranice" hidden></nav>
+        </header>
+
+        <main>
+            <!-- 1. UVOD -->
+            <section class="film-hero">
+                <div class="okvir">
+                    <div class="zaj-hero-tekst">
+                        <h1>Konji na filmu</h1>
+                        <p class="podnaslov">Simbolizam i priče</p>
+                        <p class="opis">Konji su prisutni u filmu još od ere nemog filma – bilo kao partneri legendama vesterna ili kao emocionalno središte drama, epova i animiranih filmova.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SADRŽAJ STRANICE -->
+            <section class="film-galerija">
+                <div class="okvir">
+                    <div class="zaj-naslov">
+                        <h2 style="color: #E8D4AC;">Konji na filmu</h2>
+                    </div>
+
+                    <!-- 4 POSTERA -->
+                    <div class="film-posteri">
+                        <article class="film-kartica" onclick="prikaziFilm('spirit')">
+                            <img src="./Slike/Konji na filmu/spirit.jpg" alt="Spirit">
+                            <div class="film-kartica-tekst">
+                                <h3>Spirit: pastuv sa Simarona</h3>
+                                <p>Duh koji ne može biti slomljen.</p>
+                                <span class="dugme">O filmu</span>
+                            </div>
+                        </article>
+
+                        <article class="film-kartica" onclick="prikaziFilm('blek')">
+                            <img src="./Slike/Konji na filmu/black beauty.jpg" alt="Blek bjuti">
+                            <div class="film-kartica-tekst">
+                                <h3>Blek bjuti</h3>
+                                <p>Prijatelji koje smo stekli i uspomene koje ostaju.</p>
+                                <span class="dugme">O filmu</span>
+                            </div>
+                        </article>
+
+                        <article class="film-kartica" onclick="prikaziFilm('vindstorm')">
+                            <img src="./Slike/Konji na filmu/windstorm.jpg" alt="Vindstorm">
+                            <div class="film-kartica-tekst">
+                                <h3>Vindstorm</h3>
+                                <p>Neukrotivi konj i devojka koja ga razume.</p>
+                                <span class="dugme">O filmu</span>
+                            </div>
+                        </article>
+
+                        <article class="film-kartica" onclick="prikaziFilm('sedl')">
+                            <img src="./Slike/Konji na filmu/saddle club.jpg" alt="Sedl klab">
+                            <div class="film-kartica-tekst">
+                                <h3>Sedl klab</h3>
+                                <p>Prijateljstvo i jahanje konja.</p>
+                                <span class="dugme">O filmu</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- PROZOR SA DETALJIMA (SAKRIVEN DOK SE NE KLIKNE) -->
+                    <div class="film-detalji" id="detalji" hidden>
+                        <button type="button" class="dugme" onclick="zatvoriFilm()" style="float: right;">×</button>
+                        <h3 id="film-naslov" style="color: #E8D4AC;"></h3>
+                        <p id="film-info" style="color: #D4BE91;"></p>
+                        <img id="film-slika" src="" alt="">
+                        <p id="film-opis"></p>
+                        <a id="film-link" class="dugme" href="#" target="_blank">→</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CITAT -->
+            <blockquote class="citat" style="margin: 0;">
+                <div class="okvir">
+                    „Konji često služe kao nema ogledala ljudske tuge, odanosti i otpornosti.“
+                </div>
+            </blockquote>
+
+        </main>
+
+        <!-- PODNOŽJE -->
+        <footer class="podnozje">
+            <div class="okvir podnozje-mreza">
+                <a class="podnozje-logo" href="index.html"><img src="./Slike/logo.png" alt="EQUUS"></a>
+                <p>© 2026 EQUUS | Studentski projekat</p>
+                <p>Anđela Prolović · AI 30/2024<br><a href="mailto:andjelaprolovic06@gmail.com">Kontakt</a></p>
+            </div>
+        </footer>
+    </div>
+    <button class="nazad-na-vrh" id="nazad-na-vrh" type="button" aria-label="Nazad na vrh" hidden>↑</button>
+</body>
+</html>
+
