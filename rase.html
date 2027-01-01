@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+    <!-- Anđela Prolović AI 30/2024 -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUUS – Rase konja</title>
+    <link rel="icon" type="image/png" href="./Slike/favicon.png">
+    <link rel="stylesheet" href="./zajednica.css">
+    <script src="./zajednica.js" defer></script>
+    <script src="./rase.js" defer></script>
+</head>
+<body>
+    <div class="sajt">
+        <!-- ZAJEDNIČKO ZAGLAVLJE I NAVIGACIJA -->
+        <header class="zaglavlje">
+            <div class="okvir zaglavlje-gornje">
+                <a href="index.html" class="logo" aria-label="EQUUS – početna">
+                    <img src="./Slike/logo.png" alt="EQUUS">
+                </a>
+                <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="sve-stranice" aria-label="Prikaži sve stranice">☰</button>
+            </div>
+            <nav class="okvir navigacija" aria-label="Glavna navigacija">
+                <button type="button" class="strelica" id="prethodne-strane" aria-label="Prethodne stranice">‹</button>
+                <div class="meni-prozor" id="meni-prozor">
+                    <ul class="meni" id="meni">
+                        <li><a href="index.html">Početna</a></li>
+                        <li><a href="istorija.html">Poreklo i istorija</a></li>
+                        <li><a href="rase.html" class="aktivna" aria-current="page">Rase konja</a></li>
+                        <li><a href="ponasanje.html">Ponašanje konja</a></li>
+                        <li><a href="divlji_konji.html">Divlji konji</a></li>
+                        <li><a href="sportovi.html">Konjički sportovi</a></li>
+                        <li><a href="poznati_konji.html">Poznati konji</a></li>
+                        <li><a href="mitologija.html">Konji u mitologiji i legendama</a></li>
+                        <li><a href="umetnost_i_kultura.html">Konji u umetnosti i kulturi</a></li>
+                        <li><a href="konji_na_filmu.html">Konji na filmu</a></li>
+                        <li><a href="zanimljivosti_i_mitovi.html">Zanimljivosti i mitovi</a></li>
+                        <li><a href="idealna_rasa.html">Pronađi idealnu rasu</a></li>
+                        <li><a href="kviz.html">Kviz o konjima</a></li>
+                        <li><a href="galerija.html">Multimedijalna galerija</a></li>
+                        <li><a href="zajednica.html">Zajednica</a></li>
+                    </ul>
+                </div>
+                <button type="button" class="strelica" id="sledece-strane" aria-label="Sledeće stranice">›</button>
+            </nav>
+            <nav class="sve-stranice" id="sve-stranice" aria-label="Sve stranice" hidden></nav>
+        </header>
+
+        <main>
+            <!-- 1. UVOD (isti stil kao film-hero) -->
+            <section class="rase-hero">
+                <div class="okvir">
+                    <div class="zaj-hero-tekst">
+                        <h1>Rase konja</h1>
+                        <p class="podnaslov">Raznolikost izgleda, karaktera i sposobnosti</p>
+                        <p class="opis">Konji predstavljaju jednu od najraznovrsnijih pripitomljenih životinjskih vrsta – svaka rasa nosi jedinstvenu kombinaciju osobina koje govore o njenom poreklu, istoriji i nameni.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. TAMNOZELENA GALERIJA SA KARUSELOM (isti stil kao film-galerija) -->
+            <section class="film-galerija" id="rase">
+                <div class="okvir">
+                    <div class="zaj-naslov">
+                        <h2 style="color: #E8D4AC;">Najpoznatije rase konja</h2>
+                        <p style="color: #F5F3EB;">Automatsko i ručno listanje pomoću strelica. Klik na karticu vodi do detaljnog opisa rase.</p>
+                    </div>
+
+                    <div class="rase-karusel-okvir" id="karusel-okvir">
+                        <button type="button" class="strelica" id="karusel-levo" aria-label="Prethodna rasa">‹</button>
+                        <div class="rase-karusel" id="rase-karusel" aria-label="Karusel jedanaest rasa konja" tabindex="0" role="region">
+                            <ul class="rase-traka">
+                                <li>
+                                    <a class="film-kartica" href="#arapski">
+                                        <img src="./Slike/Rase/arapski_konj.jpg" alt="Arapski konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Arapski konj</h3>
+                                            <p>Lepota i izdržljivost pustinjskog konja.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#engleski">
+                                        <img src="./Slike/Rase/engleski_punokrvni_konj.png" alt="Engleski punokrvni konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Engleski punokrvni konj</h3>
+                                            <p>Brzina i atletska sposobnost.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#akhal_teke">
+                                        <img src="./Slike/Rase/akhal_teke.jpg" alt="Akhal-teke" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Akhal-teke</h3>
+                                            <p>Zlatni dragulj Centralne Azije.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#hanoveranski">
+                                        <img src="./Slike/Rase/hanoveranski_konj.png" alt="Hanoveranski konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Hanoveranski konj</h3>
+                                            <p>Atleta konjičkog sporta.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#frizijski">
+                                        <img src="./Slike/Rase/frizijski_konj.png" alt="Frizijski konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Frizijski konj</h3>
+                                            <p>Snaga i elegancija u crnom.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#andaluzijski">
+                                        <img src="./Slike/Rase/andaluzijski_konj.png" alt="Andaluzijski konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Andaluzijski konj</h3>
+                                            <p>Elegancija španske tradicije.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#lipicaner">
+                                        <img src="./Slike/Rase/lipicaner.png" alt="Lipicaner" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Lipicaner</h3>
+                                            <p>Simbol klasične škole jahanja.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#apaluza">
+                                        <img src="./Slike/Rase/apaluza.png" alt="Apaluza" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Apaluza</h3>
+                                            <p>Jedinstvenost prirodnih šara.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#quarter">
+                                        <img src="./Slike/Rase/quarter_horse.jpg" alt="Američki Quarter Horse" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Američki Quarter Horse</h3>
+                                            <p>Eksplozivna brzina i okretnost.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#sajrski">
+                                        <img src="./Slike/Rase/sajrski_konj.jpg" alt="Šajrski konj" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Šajrski konj</h3>
+                                            <p>Blagi div među konjima.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="film-kartica" href="#setlandski">
+                                        <img src="./Slike/Rase/setlandski_poni.jpg" alt="Šetlandski poni" loading="lazy">
+                                        <div class="film-kartica-tekst">
+                                            <h3>Šetlandski poni</h3>
+                                            <p>Mala veličina, velika snaga.</p>
+                                            <span class="dugme">O rasi</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <button type="button" class="strelica" id="karusel-desno" aria-label="Sledeća rasa">›</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. PODELA KONJA -->
+            <section class="zaj-sekcija zaj-svetla" id="podela">
+                <div class="okvir">
+                    <div class="zaj-naslov">
+                        <h2>Podela konja</h2>
+                        <p>Prema telesnoj građi, temperamentu, poreklu i nameni, konji se svrstavaju u četiri osnovne grupe.</p>
+                    </div>
+                    <div class="rase-podela-mreza">
+                        <article class="rase-podela-kartica">
+                            <img src="./Slike/Rase/arapski_konj.jpg" alt="Arapski konj" loading="lazy">
+                            <div class="rase-podela-tekst">
+                                <h3>Punokrvni i laki jahaći konji</h3>
+                                <p>Odlikuju se lakšom i elegantnijom građom, brzinom, izdržljivošću i živahnim temperamentom. Najpoznatiji predstavnici su arapski i engleski punokrvni konj, kao i akhal-teke.</p>
+                                <a href="#arapski">Arapski konj →</a>
+                            </div>
+                        </article>
+
+                        <article class="rase-podela-kartica">
+                            <img src="./Slike/Rase/hanoveranski_konj.png" alt="Hanoveranski konj" loading="lazy">
+                            <div class="rase-podela-tekst">
+                                <h3>Sportski polukrvni konji</h3>
+                                <p>Razvijani su selektivnim uzgojem kako bi objedinili atletsku sposobnost, snagu, okretnost i saradljiv temperament za dresuru, prepone i višeboj.</p>
+                                <a href="#hanoveranski">Hanoveranski konj →</a>
+                            </div>
+                        </article>
+
+                        <article class="rase-podela-kartica">
+                            <img src="./Slike/Rase/sajrski_konj.jpg" alt="Šajrski konj" loading="lazy">
+                            <div class="rase-podela-tekst">
+                                <h3>Hladnokrvni konji</h3>
+                                <p>Odlikuju se krupnom građom, snažnom muskulaturom, širokim grudima i mirnim temperamentom. Nekada su imali ključnu ulogu u poljoprivredi i vuči tereta.</p>
+                                <a href="#sajrski">Šajrski konj →</a>
+                            </div>
+                        </article>
+
+                        <article class="rase-podela-kartica">
+                            <img src="./Slike/Rase/setlandski_poni.jpg" alt="Šetlandski poni" loading="lazy">
+                            <div class="rase-podela-tekst">
+                                <h3>Poniji</h3>
+                                <p>Konji manjeg rasta sa zbijenom građom, kraćim nogama i velikom otpornošću. Koriste se za rekreativno jahanje, rad sa decom i manje zaprege.</p>
+                                <a href="#setlandski">Šetlandski poni →</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. DETALJNI OPISI RASA -->
+            <section class="zaj-sekcija" id="profili">
+                <div class="okvir">
+                    <div class="zaj-naslov">
+                        <h2>Detaljni opisi rasa</h2>
+                    </div>
+
+                    <article class="rase-profil-blok" id="arapski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/arapski_konj.jpg" alt="Arapski konj" loading="lazy">
+                            <div>
+                                <p>01 / 11</p>
+                                <h3>Arapski konj</h3>
+                                <p><em>Lepota i izdržljivost pustinjskog konja.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Arabijsko poluostrvo</dd></div>
+                                    <div><dt>Temperament</dt><dd>inteligentan, živahan, osetljiv</dd></div>
+                                    <div><dt>Namena</dt><dd>jahanje, trke izdržljivosti, uzgoj</dd></div>
+                                </dl>
+                                <p>Arapski konj jedna je od najstarijih i najuticajnijih rasa konja na svetu. Razvijao se u surovim pustinjskim uslovima, gde su izdržljivost i otpornost bile od presudnog značaja.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="engleski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/engleski_punokrvni_konj.png" alt="Engleski punokrvni konj" loading="lazy">
+                            <div>
+                                <p>02 / 11</p>
+                                <h3>Engleski punokrvni konj</h3>
+                                <p><em>Brzina i atletska sposobnost.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Engleska</dd></div>
+                                    <div><dt>Temperament</dt><dd>energičan, osetljiv, živahan</dd></div>
+                                    <div><dt>Namena</dt><dd>konjske trke, sportsko jahanje</dd></div>
+                                </dl>
+                                <p>Engleski punokrvni konj razvijen je krajem XVII i tokom XVIII veka ukrštanjem domaćih kobila sa uvezenim orijentalnim pastuvima. Odlikuju ga dugačke noge, dubok grudni koš i vitko telo.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Da li ste znali?</h4>
+                                    <p>Engleski punokrvni konj imao je značajan uticaj na razvoj brojnih savremenih sportskih rasa.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="akhal_teke">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/akhal_teke.jpg" alt="Akhal-teke" loading="lazy">
+                            <div>
+                                <p>03 / 11</p>
+                                <h3>Akhal-teke</h3>
+                                <p><em>Zlatni dragulj Centralne Azije.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Turkmenistan</dd></div>
+                                    <div><dt>Temperament</dt><dd>izdržljiv, inteligentan, odan</dd></div>
+                                    <div><dt>Namena</dt><dd>jahanje, trke, discipline izdržljivosti</dd></div>
+                                </dl>
+                                <p>Akhal-teke je stara rasa konja koja se razvijala u sušnim oblastima Centralne Azije. Odlikuju ga vitka građa, duge noge, izdužen vrat i kratka, fina dlaka.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Metalni sjaj</h4>
+                                    <p>Metalni sjaj po kojem je akhal-teke poznat povezan je sa posebnom strukturom njegove dlake.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="hanoveranski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/hanoveranski_konj.png" alt="Hanoveranski konj" loading="lazy">
+                            <div>
+                                <p>04 / 11</p>
+                                <h3>Hanoveranski konj</h3>
+                                <p><em>Atleta konjičkog sporta.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Nemačka</dd></div>
+                                    <div><dt>Temperament</dt><dd>uravnotežen, saradljiv, energičan</dd></div>
+                                    <div><dt>Namena</dt><dd>dresura, preskakanje prepona, konjički višeboj</dd></div>
+                                </dl>
+                                <p>Hanoveranski konj predstavlja jednu od najpoznatijih evropskih sportskih rasa. Prepoznatljiv je po skladnoj građi, snažnim zadnjim nogama i elastičnim pokretima.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="frizijski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/frizijski_konj.png" alt="Frizijski konj" loading="lazy">
+                            <div>
+                                <p>05 / 11</p>
+                                <h3>Frizijski konj</h3>
+                                <p><em>Snaga i elegancija u crnom.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Holandija</dd></div>
+                                    <div><dt>Temperament</dt><dd>uglavnom miran, druželjubiv, saradljiv</dd></div>
+                                    <div><dt>Namena</dt><dd>dresura, vožnja zaprega, rekreativno jahanje</dd></div>
+                                </dl>
+                                <p>Frizijski konj potiče iz holandske oblasti Frizije. Njegova snažna, skladna građa, crna dlaka, duga talasasta griva i bogata dlaka na donjim delovima nogu čine ga lako prepoznatljivim.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="andaluzijski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/andaluzijski_konj.png" alt="Andaluzijski konj" loading="lazy">
+                            <div>
+                                <p>06 / 11</p>
+                                <h3>Andaluzijski konj</h3>
+                                <p><em>Elegancija španske tradicije.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Španija</dd></div>
+                                    <div><dt>Temperament</dt><dd>inteligentan, živahan, saradljiv</dd></div>
+                                    <div><dt>Namena</dt><dd>klasična dresura, tradicionalno jahanje, predstave</dd></div>
+                                </dl>
+                                <p>Andaluzijski konj, poznat i kao čisti španski konj, potiče sa Iberijskog poluostrva. Odlikuju ga skladna i mišićava građa, snažan vrat, bogata griva i izražajni pokreti.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="lipicaner">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/lipicaner.png" alt="Lipicaner" loading="lazy">
+                            <div>
+                                <p>07 / 11</p>
+                                <h3>Lipicaner</h3>
+                                <p><em>Simbol klasične škole jahanja.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Lipica, Slovenija</dd></div>
+                                    <div><dt>Temperament</dt><dd>inteligentan, uravnotežen, istrajan</dd></div>
+                                    <div><dt>Namena</dt><dd>klasična dresura, vožnja zaprega, jahanje</dd></div>
+                                </dl>
+                                <p>Istorija lipicanera vezuje se za osnivanje ergele u Lipici 1580. godine. Najpoznatiji je po povezanosti sa Španskom školom jahanja u Beču.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Lipicaneri menjaju boju</h4>
+                                    <p>Većina lipicanera rađa se sa tamnom dlakom koja postepeno posvetljuje tokom odrastanja.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="apaluza">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/apaluza.png" alt="Apaluza" loading="lazy">
+                            <div>
+                                <p>08 / 11</p>
+                                <h3>Apaluza</h3>
+                                <p><em>Jedinstvenost prirodnih šara.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>SAD</dd></div>
+                                    <div><dt>Temperament</dt><dd>inteligentan, prilagodljiv, svestran</dd></div>
+                                    <div><dt>Namena</dt><dd>vestern jahanje, rekreacija, sportsko jahanje</dd></div>
+                                </dl>
+                                <p>Apaluza je američka rasa čiji je razvoj usko povezan sa starosedelačkim narodom Nez Perce. Najprepoznatljivija osobina joj je raznovrsnost šara na dlaci.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Više od šara</h4>
+                                    <p>Apaluza, osim karakterističnih šara na dlaci, može imati pegavu kožu i prugasta kopita.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="quarter">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/quarter_horse.jpg" alt="Američki Quarter Horse" loading="lazy">
+                            <div>
+                                <p>09 / 11</p>
+                                <h3>Američki Quarter Horse</h3>
+                                <p><em>Eksplozivna brzina i okretnost.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>SAD</dd></div>
+                                    <div><dt>Temperament</dt><dd>uglavnom miran, saradljiv, inteligentan</dd></div>
+                                    <div><dt>Namena</dt><dd>rad sa stokom, vestern discipline, kratke trke</dd></div>
+                                </dl>
+                                <p>Američki Quarter Horse ime je dobio po svojoj sposobnosti postizanja velike brzine na trkama dužine četvrtine milje. Odlikuju ga snažna muskulatura i razvijen zadnji deo tela.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="sajrski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/sajrski_konj.jpg" alt="Šajrski konj" loading="lazy">
+                            <div>
+                                <p>10 / 11</p>
+                                <h3>Šajrski konj</h3>
+                                <p><em>Blagi div među konjima.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Engleska</dd></div>
+                                    <div><dt>Temperament</dt><dd>uglavnom miran, strpljiv, poslušan</dd></div>
+                                    <div><dt>Namena</dt><dd>vuča tereta, poljoprivreda, vožnja zaprega</dd></div>
+                                </dl>
+                                <p>Šajrski konj pripada najvećim i najsnažnijim rasama konja na svetu. Uprkos svojoj veličini i snazi, poznat je po blagom i mirnom temperamentu.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Blagi divovi</h4>
+                                    <p>Pojedini šajrski konji mogu dostići telesnu masu veću od jedne tone.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="rase-profil-blok" id="setlandski">
+                        <div class="zaj-o-nama">
+                            <img src="./Slike/Rase/setlandski_poni.jpg" alt="Šetlandski poni" loading="lazy">
+                            <div>
+                                <p>11 / 11</p>
+                                <h3>Šetlandski poni</h3>
+                                <p><em>Mala veličina, velika snaga.</em></p>
+                                <dl class="rase-osobine">
+                                    <div><dt>Poreklo</dt><dd>Šetlandska ostrva, Škotska</dd></div>
+                                    <div><dt>Temperament</dt><dd>inteligentan, samostalan, ponekad tvrdoglav</dd></div>
+                                    <div><dt>Namena</dt><dd>rekreativno jahanje, manje zaprege, rad sa decom</dd></div>
+                                </dl>
+                                <p>Šetlandski poni razvio se na severu Škotske, u uslovima hladne klime. Ima kratke, snažne noge, bogatu grivu i veliku fizičku snagu u odnosu na svoju veličinu.</p>
+                                <aside class="rase-zanimljivost">
+                                    <h4>Mali rudari</h4>
+                                    <p>Šetlandski poniji nekada su korišćeni u podzemnim rudnicima upravo zbog svoje male veličine i velike snage.</p>
+                                </aside>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+                        <!-- 5. UPOREDI RASE -->
+            <section class="zaj-sekcija zaj-tamna" id="tabela">
+                <div class="okvir">
+                    <div class="zaj-naslov">
+                        <h2>Uporedi rase</h2>
+                        <p>Izaberite dve rase iz padajućih menija i uporedite njihove karakteristike jednu pored druge.</p>
+                    </div>
+
+                    <div class="uporedi-kartice-mreza">
+                        <!-- PRVA RASA -->
+                        <article class="uporedi-kartica">
+                            <div class="uporedi-zaglavlje">
+                                <span class="uporedi-oznaka">Rasa 01</span>
+                                <select id="izbor-rasa-1" aria-label="Izaberi prvu rasu">
+                                    <option value="frizijski" selected>Frizijski konj</option>
+                                    <option value="arapski">Arapski konj</option>
+                                    <option value="engleski">Engleski punokrvni konj</option>
+                                    <option value="akhal_teke">Akhal-teke</option>
+                                    <option value="hanoveranski">Hanoveranski konj</option>
+                                    <option value="andaluzijski">Andaluzijski konj</option>
+                                    <option value="lipicaner">Lipicaner</option>
+                                    <option value="apaluza">Apaluza</option>
+                                    <option value="quarter">Američki Quarter Horse</option>
+                                    <option value="sajrski">Šajrski konj</option>
+                                    <option value="setlandski">Šetlandski poni</option>
+                                </select>
+                            </div>
+                            <img id="slika-rasa-1" src="./Slike/Rase/frizijski_konj.png" alt="Frizijski konj">
+                            <dl class="uporedi-lista">
+                                <div><dt>Visina</dt><dd id="visina-1">155–170 cm</dd></div>
+                                <div><dt>Masa</dt><dd id="masa-1">500–650 kg</dd></div>
+                                <div><dt>Poreklo</dt><dd id="poreklo-1">Holandija</dd></div>
+                                <div><dt>Namena</dt><dd id="namena-1">Dresura i zaprega</dd></div>
+                                <div><dt>Tip</dt><dd id="tip-1">Toplokrvni</dd></div>
+                            </dl>
+                        </article>
+
+                        <!-- CENTRALNA OZNAKA VS -->
+                        <div class="uporedi-vs" aria-hidden="true">VS</div>
+
+                        <!-- DRUGA RASA -->
+                        <article class="uporedi-kartica">
+                            <div class="uporedi-zaglavlje">
+                                <span class="uporedi-oznaka">Rasa 02</span>
+                                <select id="izbor-rasa-2" aria-label="Izaberi drugu rasu">
+                                    <option value="andaluzijski" selected>Andaluzijski konj</option>
+                                    <option value="arapski">Arapski konj</option>
+                                    <option value="engleski">Engleski punokrvni konj</option>
+                                    <option value="akhal_teke">Akhal-teke</option>
+                                    <option value="hanoveranski">Hanoveranski konj</option>
+                                    <option value="frizijski">Frizijski konj</option>
+                                    <option value="lipicaner">Lipicaner</option>
+                                    <option value="apaluza">Apaluza</option>
+                                    <option value="quarter">Američki Quarter Horse</option>
+                                    <option value="sajrski">Šajrski konj</option>
+                                    <option value="setlandski">Šetlandski poni</option>
+                                </select>
+                            </div>
+                            <img id="slika-rasa-2" src="./Slike/Rase/andaluzijski_konj.png" alt="Andaluzijski konj">
+                            <dl class="uporedi-lista">
+                                <div><dt>Visina</dt><dd id="visina-2">150–165 cm</dd></div>
+                                <div><dt>Masa</dt><dd id="masa-2">450–600 kg</dd></div>
+                                <div><dt>Poreklo</dt><dd id="poreklo-2">Španija</dd></div>
+                                <div><dt>Namena</dt><dd id="namena-2">Klasična dresura</dd></div>
+                                <div><dt>Tip</dt><dd id="tip-2">Toplokrvni</dd></div>
+                            </dl>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CITAT (isti kao na stranici Konji na filmu) -->
+            <blockquote class="citat" style="margin: 0;">
+                <div class="okvir">
+                    „Od malenog šetlandskog ponija do veličanstvenog šajrskog konja, svaka rasa predstavlja jedinstven rezultat dugotrajnog razvoja, prilagođavanja i odnosa sa čovekom.“
+                </div>
+            </blockquote>
+        </main>
+
+        <!-- PODNOŽJE -->
+        <footer class="podnozje">
+            <div class="okvir podnozje-mreza">
+                <a class="podnozje-logo" href="index.html"><img src="./Slike/logo.png" alt="EQUUS"></a>
+                <p>© 2026 EQUUS | Studentski projekat</p>
+                <p>Anđela Prolović · AI 30/2024<br><a href="mailto:andjelaprolovic06@gmail.com">Kontakt</a></p>
+            </div>
+        </footer>
+    </div>
+    <button class="nazad-na-vrh" id="nazad-na-vrh" type="button" aria-label="Nazad na vrh" hidden>↑</button>
+</body>
+</html>
