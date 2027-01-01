@@ -52,3 +52,58 @@
     background-position: center;
     background-size: cover;
 }
+
+/* KONJI NA FILMU */
+.film-galerija {
+    background: #172C25;
+    color: #F8F7F2;
+    padding: 3.5rem 0;
+}
+.film-posteri {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+}
+.film-kartica {
+    background: #10251E;
+    border: 1px solid #506B5E;
+    cursor: pointer;
+}
+.film-kartica:hover {
+    border-color: #D4BE91;
+}
+.film-kartica img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+.film-kartica-tekst {
+    padding: 1rem;
+}
+.film-detalji {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #10251E;
+    border: 1px solid #D4BE91;
+}
+.film-detalji img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin: 1rem 0;
+}
+
+@media (max-width: 900px) {
+    .film-posteri { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+    .film-posteri { grid-template-columns: 1fr; }
+}
+
+.citat {
+    background: #F8F7F2;
+    color: #172C25;
+    padding: 3.5rem 0;
+    text-align: center;
+    font: italic 2.1rem/1.35 "Cormorant Garamond", Georgia, serif;
+}
