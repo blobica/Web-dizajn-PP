@@ -107,3 +107,213 @@
     text-align: center;
     font: italic 2.1rem/1.35 "Cormorant Garamond", Georgia, serif;
 }
+
+/* RASE KONJA */
+.rase-hero {
+    min-height: 24rem;
+    padding: 4rem 0;
+    color: #F8F7F2;
+    background: linear-gradient(90deg, rgba(16,37,30,.92), rgba(16,37,30,.68)),
+                url("./Slike/Rase/uvod.png") center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.rase-karusel-okvir {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.rase-karusel {
+    flex: 1;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.rase-karusel::-webkit-scrollbar {
+    display: none;
+}
+.rase-traka {
+    display: flex;
+    gap: 1.25rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.rase-traka li {
+    flex: 0 0 250px;
+}
+.rase-traka .film-kartica {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: #F8F7F2;
+}
+.rase-traka .film-kartica img {
+    aspect-ratio: 3 / 2;
+}
+.rase-traka .film-kartica-tekst {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.rase-traka .film-kartica-tekst .dugme {
+    margin-top: auto;
+}
+
+/* Podela u 4 grupe i profili rasa */
+.rase-podela-mreza {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+.rase-podela-kartica {
+    background: white;
+    border: 1px solid #B8BEB1;
+    display: flex;
+    flex-direction: column;
+}
+.rase-podela-kartica img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+.rase-podela-tekst {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.rase-podela-tekst a {
+    margin-top: auto;
+    color: #31594B;
+    font-weight: 600;
+}
+.rase-profil-blok {
+    padding: 2.5rem 0;
+    border-bottom: 1px solid #B8BEB1;
+}
+.rase-profil-blok:last-child {
+    border-bottom: none;
+}
+.rase-osobine {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    background: #E9EEE7;
+    border: 1px solid #B8BEB1;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+.rase-osobine dt {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #31594B;
+    font-weight: 600;
+}
+.rase-osobine dd {
+    margin: 0.25rem 0 0;
+}
+.rase-zanimljivost {
+    background: #172C25;
+    color: #F8F7F2;
+    padding: 1.2rem 1.4rem;
+    margin-top: 1rem;
+}
+.rase-zanimljivost h4 {
+    color: #E8D4AC;
+    margin-bottom: 0.3rem;
+}
+
+/* Uporedi rase */
+.uporedi-okvir {
+    background: white;
+    border: 1px solid #B8BEB1;
+    padding: 2rem;
+}
+.uporedi-izbor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+.uporedi-kolona select {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid #B8BEB1;
+    background: #F8F7F2;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+.uporedi-kolona img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid #B8BEB1;
+}
+.uporedi-tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+.uporedi-tabela th,
+.uporedi-tabela td {
+    padding: 0.85rem 0.75rem;
+    border-bottom: 1px solid #B8BEB1;
+    text-align: left;
+}
+.uporedi-tabela th {
+    width: 22%;
+    color: #172C25;
+}
+.uporedi-tabela td {
+    width: 39%;
+}
+
+@media (max-width: 768px) {
+    .rase-podela-mreza,
+    .uporedi-izbor,
+    .rase-osobine {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tamnozelena sekcija sa žutim naslovima, belim tekstom i svetlim okvirima */
+.zaj-tamna {
+    background: #172C25;
+    color: #F8F7F2;
+}
+.zaj-tamna h2,
+.zaj-tamna h3 {
+    color: #E8D4AC !important;
+}
+.zaj-tamna p,
+.zaj-tamna em,
+.zaj-tamna .zaj-o-nama em {
+    color: #F8F7F2 !important;
+}
+.zaj-tamna .rase-osobine {
+    background: #F8F7F2;
+    color: #1D241E;
+    border: 1px solid #B8BEB1;
+}
+.zaj-tamna .rase-osobine dt {
+    color: #31594B;
+}
+.zaj-tamna .rase-osobine dd {
+    color: #172C25;
+}
+.zaj-tamna .rase-zanimljivost {
+    background: #E9EEE7;
+    color: #1D241E;
+    border: 1px solid #B8BEB1;
+}
+.zaj-tamna .rase-zanimljivost h4,
+.zaj-tamna .rase-zanimljivost p {
+    color: #172C25 !important;
+}
+.zaj-tamna .uporedi-okvir,
+.zaj-tamna .uporedi-okvir th,
+.zaj-tamna .uporedi-okvir td {
+    color: #1D241E;
+}
